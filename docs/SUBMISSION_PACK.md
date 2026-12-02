@@ -12,7 +12,7 @@ QuoteGuard gives Solana agents a pre-signing check and a verifiable research mem
 
 The price-check tool implements the suggested trade-quote guard. The diligence tool gathers price history, observed pool reserve, holder concentration, token authority flags and priced category peers. Solana mint identities, token decimal scales and direct pool relationships drive the result. [Official AI Agents listing](https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data/)
 
-| Form field | Material for the principal |
+| Form field | Published submission value |
 | --- | --- |
 | Track | Long Tail · AI Agents |
 | App/demo | Publish the standalone [offline desk](../dist/offline.html) or provide a downloadable version |
@@ -38,4 +38,4 @@ Data provided by CoinGecko. On-chain data provided by GeckoTerminal. [CoinGecko]
 
 **Handoff status**
 
-Prepared locally for principal review. Public repository, public demo/video URLs and the Earn submission require publication by the principal. The build used public GET endpoints and free tooling. [Hackathon](https://superteam.fun/earn/hackathon/long-tail/)
+Public repository: https://github.com/z121245017-ai/quoteguard-mcp · Live interactive signed replay: https://z121245017-ai.github.io/quoteguard-mcp/ · 84s 1080p demo video: https://github.com/z121245017-ai/quoteguard-mcp/releases/download/v1.0.0/demo_quoteguard_1080p.mp4
