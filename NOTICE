@@ -1,0 +1,13 @@
+QuoteGuard MCP
+Copyright 2026 QuoteGuard MCP contributors. Original project code is licensed under MIT.
+
+Data provided by CoinGecko — https://www.coingecko.com/
+On-chain data provided by GeckoTerminal — https://www.geckoterminal.com/
+The dated capture contains attributed public API responses for reproducible judging.
+CoinGecko, GeckoTerminal, Solana, assets, metadata and third-party marks retain their
+respective rights. See https://www.coingecko.com/en/api_terms and the attribution
+guide at https://brand.coingecko.com/resources/attribution-guide.
+
+Third-party packages retain the licenses and notices in their original npm archives.
+vendor/bank.json identifies the package versions, registry origins and SHA-512 hashes.
+The bank is an offline installation convenience for the downloadable review package.

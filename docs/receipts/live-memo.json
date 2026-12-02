@@ -1,0 +1,249 @@
+{
+  "at_utc": "2026-12-02T06:37:41.301Z",
+  "transport": "public keyless --live stdio",
+  "subject": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "coverage": "partial",
+  "verification": {
+    "valid": true,
+    "checked": 18,
+    "errors": []
+  },
+  "missing": [],
+  "acquisition_errors": [],
+  "fields": [
+    {
+      "claim": "symbol",
+      "value": "Bonk",
+      "source": {
+        "citation_id": "qg:24c598198ad32d4bbeac74e002f1b3b273c42a7d09f016cf220e8cf43975a147#/data/attributes/symbol",
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+        "fetched_at_utc": "2026-12-02T06:37:30.720Z",
+        "raw_json_path": "/data/attributes/symbol",
+        "response_sha256": "6bf7ae2c61c79c24221d204fad07f36ab0b33e2bcc69ea7a16f7302fb4ed2bc6",
+        "source_kind": "market",
+        "record_key": "info:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      }
+    },
+    {
+      "claim": "reference",
+      "value": "2.150968843617953e-06",
+      "source": {
+        "citation_id": "qg:0cf7fce0004ef8f487cf8fdf1324d9bebb105a1bf2f95fdd5630023e06f9d5a7#/bonk/usd",
+        "endpoint": "https://api.coingecko.com/api/v3/simple/price?ids=bonk&vs_currencies=usd&include_last_updated_at=true&precision=full",
+        "fetched_at_utc": "2026-12-02T06:37:41.286Z",
+        "raw_json_path": "/bonk/usd",
+        "response_sha256": "d87de1d382ee92c04227646e446d12c57f55d13a51e805c172d725715a8c1f43",
+        "source_kind": "market",
+        "record_key": "simple"
+      }
+    },
+    {
+      "claim": "spot",
+      "value": "0.00000213651460704254789376925444047575465508517727094642386117193866",
+      "source": {
+        "citation_id": "qg:511f42d7e2c164ff113951ab30a6829122cb4cb2717a0e7fa798f74980fb94c3#/data/attributes/token_prices/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263?include_24hr_price_change=true&include_total_reserve_in_usd=true",
+        "fetched_at_utc": "2026-12-02T06:37:40.019Z",
+        "raw_json_path": "/data/attributes/token_prices/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "response_sha256": "80319f8b75398f7832a4045b622ec69f8f50e104b26e2378c49bef9855b8b1d7",
+        "source_kind": "market",
+        "record_key": "onchain"
+      }
+    },
+    {
+      "claim": "old_close",
+      "value": "2.152772604000571e-06",
+      "source": {
+        "citation_id": "qg:73e9697bba2c440a374cf4c5cd5ae1624509cfacdea3d27900f6571dc9a35b6a#/data/attributes/ohlcv_list/59/4",
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9/ohlcv/minute?aggregate=1&limit=60&currency=usd&token=base",
+        "fetched_at_utc": "2026-12-02T06:37:34.686Z",
+        "raw_json_path": "/data/attributes/ohlcv_list/59/4",
+        "response_sha256": "ab2ff99fa7fba6aaf844fe43a2f2935497449676462644333bbe75f8567f4839",
+        "source_kind": "market",
+        "record_key": "ohlcv:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      }
+    },
+    {
+      "claim": "old_time",
+      "value": "1796189880",
+      "source": {
+        "citation_id": "qg:73e9697bba2c440a374cf4c5cd5ae1624509cfacdea3d27900f6571dc9a35b6a#/data/attributes/ohlcv_list/59/0",
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9/ohlcv/minute?aggregate=1&limit=60&currency=usd&token=base",
+        "fetched_at_utc": "2026-12-02T06:37:34.686Z",
+        "raw_json_path": "/data/attributes/ohlcv_list/59/0",
+        "response_sha256": "ab2ff99fa7fba6aaf844fe43a2f2935497449676462644333bbe75f8567f4839",
+        "source_kind": "market",
+        "record_key": "ohlcv:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      }
+    },
+    {
+      "claim": "new_close",
+      "value": "2.1525454465365306e-06",
+      "source": {
+        "citation_id": "qg:73e9697bba2c440a374cf4c5cd5ae1624509cfacdea3d27900f6571dc9a35b6a#/data/attributes/ohlcv_list/0/4",
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9/ohlcv/minute?aggregate=1&limit=60&currency=usd&token=base",
+        "fetched_at_utc": "2026-12-02T06:37:34.686Z",
+        "raw_json_path": "/data/attributes/ohlcv_list/0/4",
+        "response_sha256": "ab2ff99fa7fba6aaf844fe43a2f2935497449676462644333bbe75f8567f4839",
+        "source_kind": "market",
+        "record_key": "ohlcv:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      }
+    },
+    {
+      "claim": "new_time",
+      "value": "1796193420",
+      "source": {
+        "citation_id": "qg:73e9697bba2c440a374cf4c5cd5ae1624509cfacdea3d27900f6571dc9a35b6a#/data/attributes/ohlcv_list/0/0",
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9/ohlcv/minute?aggregate=1&limit=60&currency=usd&token=base",
+        "fetched_at_utc": "2026-12-02T06:37:34.686Z",
+        "raw_json_path": "/data/attributes/ohlcv_list/0/0",
+        "response_sha256": "ab2ff99fa7fba6aaf844fe43a2f2935497449676462644333bbe75f8567f4839",
+        "source_kind": "market",
+        "record_key": "ohlcv:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      }
+    },
+    {
+      "claim": "day_change",
+      "value": "-1.882091917395829",
+      "source": {
+        "citation_id": "qg:511f42d7e2c164ff113951ab30a6829122cb4cb2717a0e7fa798f74980fb94c3#/data/attributes/h24_price_change_percentage/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263?include_24hr_price_change=true&include_total_reserve_in_usd=true",
+        "fetched_at_utc": "2026-12-02T06:37:40.019Z",
+        "raw_json_path": "/data/attributes/h24_price_change_percentage/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+        "response_sha256": "80319f8b75398f7832a4045b622ec69f8f50e104b26e2378c49bef9855b8b1d7",
+        "source_kind": "market",
+        "record_key": "onchain"
+      }
+    },
+    {
+      "claim": "reserve",
+      "value": "221874.3598",
+      "source": {
+        "citation_id": "qg:571aed8c39e5e03b84ffbbc91666d0c861c88c711ab78abc3c08cade45110f0a#/data/1/attributes/reserve_in_usd",
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=base_token,quote_token&page=1",
+        "fetched_at_utc": "2026-12-02T06:37:32.623Z",
+        "raw_json_path": "/data/1/attributes/reserve_in_usd",
+        "response_sha256": "5bbedd3a128d2655084494509f9be5fb274db4c61dee5cae1bd12c8acf959f7f",
+        "source_kind": "market",
+        "record_key": "pools:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      }
+    },
+    {
+      "claim": "holders",
+      "value": "1021248",
+      "source": {
+        "citation_id": "qg:24c598198ad32d4bbeac74e002f1b3b273c42a7d09f016cf220e8cf43975a147#/data/attributes/holders/count",
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+        "fetched_at_utc": "2026-12-02T06:37:30.720Z",
+        "raw_json_path": "/data/attributes/holders/count",
+        "response_sha256": "6bf7ae2c61c79c24221d204fad07f36ab0b33e2bcc69ea7a16f7302fb4ed2bc6",
+        "source_kind": "market",
+        "record_key": "info:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      }
+    },
+    {
+      "claim": "concentration",
+      "value": "40.5764",
+      "source": {
+        "citation_id": "qg:24c598198ad32d4bbeac74e002f1b3b273c42a7d09f016cf220e8cf43975a147#/data/attributes/holders/distribution_percentage/top_10",
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+        "fetched_at_utc": "2026-12-02T06:37:30.720Z",
+        "raw_json_path": "/data/attributes/holders/distribution_percentage/top_10",
+        "response_sha256": "6bf7ae2c61c79c24221d204fad07f36ab0b33e2bcc69ea7a16f7302fb4ed2bc6",
+        "source_kind": "market",
+        "record_key": "info:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      }
+    },
+    {
+      "claim": "holder_time",
+      "value": "2026-12-02T06:30:29Z",
+      "source": {
+        "citation_id": "qg:24c598198ad32d4bbeac74e002f1b3b273c42a7d09f016cf220e8cf43975a147#/data/attributes/holders/last_updated",
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+        "fetched_at_utc": "2026-12-02T06:37:30.720Z",
+        "raw_json_path": "/data/attributes/holders/last_updated",
+        "response_sha256": "6bf7ae2c61c79c24221d204fad07f36ab0b33e2bcc69ea7a16f7302fb4ed2bc6",
+        "source_kind": "market",
+        "record_key": "info:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      }
+    },
+    {
+      "claim": "mint_authority",
+      "value": "no",
+      "source": {
+        "citation_id": "qg:24c598198ad32d4bbeac74e002f1b3b273c42a7d09f016cf220e8cf43975a147#/data/attributes/mint_authority",
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+        "fetched_at_utc": "2026-12-02T06:37:30.720Z",
+        "raw_json_path": "/data/attributes/mint_authority",
+        "response_sha256": "6bf7ae2c61c79c24221d204fad07f36ab0b33e2bcc69ea7a16f7302fb4ed2bc6",
+        "source_kind": "market",
+        "record_key": "info:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      }
+    },
+    {
+      "claim": "freeze_authority",
+      "value": "no",
+      "source": {
+        "citation_id": "qg:24c598198ad32d4bbeac74e002f1b3b273c42a7d09f016cf220e8cf43975a147#/data/attributes/freeze_authority",
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+        "fetched_at_utc": "2026-12-02T06:37:30.720Z",
+        "raw_json_path": "/data/attributes/freeze_authority",
+        "response_sha256": "6bf7ae2c61c79c24221d204fad07f36ab0b33e2bcc69ea7a16f7302fb4ed2bc6",
+        "source_kind": "market",
+        "record_key": "info:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      }
+    },
+    {
+      "claim": "honeypot",
+      "value": "unknown",
+      "source": {
+        "citation_id": "qg:24c598198ad32d4bbeac74e002f1b3b273c42a7d09f016cf220e8cf43975a147#/data/attributes/is_honeypot",
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+        "fetched_at_utc": "2026-12-02T06:37:30.720Z",
+        "raw_json_path": "/data/attributes/is_honeypot",
+        "response_sha256": "6bf7ae2c61c79c24221d204fad07f36ab0b33e2bcc69ea7a16f7302fb4ed2bc6",
+        "source_kind": "market",
+        "record_key": "info:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      }
+    },
+    {
+      "claim": "category",
+      "value": "Solana Meme",
+      "source": {
+        "citation_id": "qg:f0acc871276ebd73af6f9a29654205c7662b41a2d0c2b6f71460539bebc1ba29#/categories/8",
+        "endpoint": "https://api.coingecko.com/api/v3/coins/bonk?localization=false&tickers=false&market_data=false&community_data=false&developer_data=false&sparkline=false",
+        "fetched_at_utc": "2026-12-02T06:37:35.188Z",
+        "raw_json_path": "/categories/8",
+        "response_sha256": "15591a007d3e45f4c437f422f8328a59ff69686fcc5af96e0d4a588adad46626",
+        "source_kind": "market",
+        "record_key": "coin:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      }
+    },
+    {
+      "claim": "peer",
+      "value": "Pudgy Penguins",
+      "source": {
+        "citation_id": "qg:95b7969fa00df2d0b173083b5ec30ab4c6e4dfd3f899f8332bbf0881318ff454#/0/name",
+        "endpoint": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=solana-meme-coins&order=market_cap_desc&per_page=4&page=1&sparkline=false",
+        "fetched_at_utc": "2026-12-02T06:37:39.295Z",
+        "raw_json_path": "/0/name",
+        "response_sha256": "d444e197018b20169ffc42b6998640ed9e9427c10e71b53a28187333c5f4f19a",
+        "source_kind": "market",
+        "record_key": "peers:solana-meme-coins"
+      }
+    },
+    {
+      "claim": "peer_price",
+      "value": "0.00444452",
+      "source": {
+        "citation_id": "qg:95b7969fa00df2d0b173083b5ec30ab4c6e4dfd3f899f8332bbf0881318ff454#/0/current_price",
+        "endpoint": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=solana-meme-coins&order=market_cap_desc&per_page=4&page=1&sparkline=false",
+        "fetched_at_utc": "2026-12-02T06:37:39.295Z",
+        "raw_json_path": "/0/current_price",
+        "response_sha256": "d444e197018b20169ffc42b6998640ed9e9427c10e71b53a28187333c5f4f19a",
+        "source_kind": "market",
+        "record_key": "peers:solana-meme-coins"
+      }
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "started_at_utc": "2026-12-02T06:34:37.342Z",
+  "finished_at_utc": "2026-12-02T06:34:58.799Z",
+  "api_plan": "keyless public",
+  "transport": "stdio subprocess --live",
+  "caller_input": "Generated fixed amounts from the signed replay, stamped at smoke-test intake. No transaction.",
+  "quote": {
+    "inputMint": "So11111111111111111111111111111111111111112",
+    "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "inAmount": "1000000000",
+    "outAmount": "72227374",
+    "quotedAt": "2026-12-02T06:34:37.342Z",
+    "poolAddress": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE"
+  },
+  "guard": {
+    "decision": "BLOCK",
+    "reasons": [
+      "MISSING_PRICE"
+    ],
+    "deviation_bps": null,
+    "as_of_utc": "2026-12-02T06:34:48.032Z",
+    "sources": [
+      {
+        "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/So11111111111111111111111111111111111111112,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_24hr_price_change=true&include_total_reserve_in_usd=true",
+        "fetched_at_utc": "2026-12-02T06:34:48.031Z",
+        "response_sha256": "9bc975e4dfce982df001a0ebb1fa62724f45def203176dfdc8300a0cea4534e1",
+        "raw_json_path": ""
+      },
+      {
+        "endpoint": "https://api.coingecko.com/api/v3/simple/price?ids=wrapped-solana,usd-coin&vs_currencies=usd&include_last_updated_at=true&precision=full",
+        "fetched_at_utc": "2026-12-02T06:34:46.688Z",
+        "response_sha256": "75800270cbc7ec6541bba11c78942ff28ea97f02454316ca5e1c01ee2cd53882",
+        "raw_json_path": "/wrapped-solana/usd"
+      },
+      {
+        "endpoint": "https://api.coingecko.com/api/v3/simple/price?ids=wrapped-solana,usd-coin&vs_currencies=usd&include_last_updated_at=true&precision=full",
+        "fetched_at_utc": "2026-12-02T06:34:46.688Z",
+        "response_sha256": "75800270cbc7ec6541bba11c78942ff28ea97f02454316ca5e1c01ee2cd53882",
+        "raw_json_path": "/wrapped-solana/last_updated_at"
+      },
+      {
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/info",
+        "fetched_at_utc": "2026-12-02T06:34:37.942Z",
+        "response_sha256": "f361702c2c2a296a7fb3058ec32d0f5ff8e48846fde02975669ee572def29404",
+        "raw_json_path": "/data/attributes/decimals"
+      },
+      {
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?include=base_token,quote_token&page=1",
+        "fetched_at_utc": "2026-12-02T06:34:39.767Z",
+        "response_sha256": "6db26bcdfafe1a4fd0e0fe8d93b5715e4940eab6829fed64710c783c656c5a0d",
+        "raw_json_path": "/data/3/attributes/reserve_in_usd"
+      },
+      {
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/info",
+        "fetched_at_utc": "2026-12-02T06:34:37.942Z",
+        "response_sha256": "f361702c2c2a296a7fb3058ec32d0f5ff8e48846fde02975669ee572def29404",
+        "raw_json_path": "/data/attributes/address"
+      },
+      {
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?include=base_token,quote_token&page=1",
+        "fetched_at_utc": "2026-12-02T06:34:39.767Z",
+        "response_sha256": "6db26bcdfafe1a4fd0e0fe8d93b5715e4940eab6829fed64710c783c656c5a0d",
+        "raw_json_path": "/data/3/attributes/address"
+      },
+      {
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?include=base_token,quote_token&page=1",
+        "fetched_at_utc": "2026-12-02T06:34:39.767Z",
+        "response_sha256": "6db26bcdfafe1a4fd0e0fe8d93b5715e4940eab6829fed64710c783c656c5a0d",
+        "raw_json_path": "/data/3/relationships/base_token/data/id"
+      },
+      {
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?include=base_token,quote_token&page=1",
+        "fetched_at_utc": "2026-12-02T06:34:39.767Z",
+        "response_sha256": "6db26bcdfafe1a4fd0e0fe8d93b5715e4940eab6829fed64710c783c656c5a0d",
+        "raw_json_path": "/data/3/relationships/quote_token/data/id"
+      },
+      {
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/info",
+        "fetched_at_utc": "2026-12-02T06:34:37.942Z",
+        "response_sha256": "f361702c2c2a296a7fb3058ec32d0f5ff8e48846fde02975669ee572def29404",
+        "raw_json_path": "/data"
+      },
+      {
+        "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?include=base_token,quote_token&page=1",
+        "fetched_at_utc": "2026-12-02T06:34:39.767Z",
+        "response_sha256": "6db26bcdfafe1a4fd0e0fe8d93b5715e4940eab6829fed64710c783c656c5a0d",
+        "raw_json_path": "/data"
+      },
+      {
+        "endpoint": "https://api.coingecko.com/api/v3/simple/price?ids=wrapped-solana,usd-coin&vs_currencies=usd&include_last_updated_at=true&precision=full",
+        "fetched_at_utc": "2026-12-02T06:34:46.688Z",
+        "response_sha256": "75800270cbc7ec6541bba11c78942ff28ea97f02454316ca5e1c01ee2cd53882",
+        "raw_json_path": ""
+      }
+    ],
+    "upstream_errors": [
+      {
+        "reason": "HTTP_429",
+        "requested_endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/So11111111111111111111111111111111111111112,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v?include_24hr_price_change=true&include_total_reserve_in_usd=true"
+      }
+    ]
+  },
+  "memo": {
+    "subject": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "context_id": "9ad143d72364ce85985c26a31b481077aa2c488df92c34e70de93aa3cf03cc13",
+    "coverage": "partial",
+    "upstream_errors": [
+      {
+        "reason": "HTTP_429",
+        "evidence": {
+          "citation_id": "qg:feb4b7531adf2bc8d18d6cc0f88fd4955095e6c008d17a6b12b1cf262a697b61#",
+          "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info",
+          "fetched_at_utc": "2026-12-02T06:34:50.136Z",
+          "raw_json_path": "",
+          "response_sha256": "5f452e59271269728533dfc031481747eb5967ed86545007e72998df24868f6a",
+          "source_kind": "acquisition-error",
+          "record_key": "error:info:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+        },
+        "observation": "{\"reason\":\"HTTP_429\",\"requested_endpoint\":\"https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info\"}"
+      },
+      {
+        "reason": "HTTP_429",
+        "evidence": {
+          "citation_id": "qg:9022ba74ff5d56b0a5b6f93aa66660d77190a2881012b981eff5600edf26c745#",
+          "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=base_token,quote_token&page=1",
+          "fetched_at_utc": "2026-12-02T06:34:52.231Z",
+          "raw_json_path": "",
+          "response_sha256": "7f5c9237881fcc2a0972cab34bb46504fd6d9348984d782fdac1965d42e83413",
+          "source_kind": "acquisition-error",
+          "record_key": "error:pools:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+        },
+        "observation": "{\"reason\":\"HTTP_429\",\"requested_endpoint\":\"https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?include=base_token,quote_token&page=1\"}"
+      },
+      {
+        "reason": "HTTP_429",
+        "evidence": {
+          "citation_id": "qg:bd7b8dfdd5c108f34538c35bfa8abf5654d333b751eabe74a4198b55f4bed5ad#",
+          "endpoint": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263?include_24hr_price_change=true&include_total_reserve_in_usd=true",
+          "fetched_at_utc": "2026-12-02T06:34:57.223Z",
+          "raw_json_path": "",
+          "response_sha256": "93bfb1e1b5ea0a8ffa07136bf35150370b7f3e2f7a1f07ade00263324100899b",
+          "source_kind": "acquisition-error",
+          "record_key": "error:onchain"
+        },
+        "observation": "{\"reason\":\"HTTP_429\",\"requested_endpoint\":\"https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263?include_24hr_price_change=true&include_total_reserve_in_usd=true\"}"
+      }
+    ],
+    "verified": {
+      "valid": true,
+      "checked": 4,
+      "errors": []
+    },
+    "unavailable": [
+      "symbol",
+      "spot",
+      "old_close",
+      "old_time",
+      "new_close",
+      "new_time",
+      "day_change",
+      "reserve",
+      "holders",
+      "concentration",
+      "holder_time",
+      "mint_authority",
+      "freeze_authority",
+      "honeypot"
+    ]
+  }
+}

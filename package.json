@@ -1,0 +1,37 @@
+{
+  "name": "quoteguard-mcp",
+  "version": "1.0.0",
+  "description": "Grounded Solana pre-swap quote guard and independently verifiable research memos",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.14.0"
+  },
+  "files": ["cli", "core", "data", "mcp", "sdk", "NOTICE", "LICENSE", "README.md"],
+  "bin": {
+    "quoteguard": "./cli/index.mjs",
+    "quoteguard-mcp": "./mcp/server.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./sdk/index.d.ts",
+      "import": "./sdk/index.mjs"
+    }
+  },
+  "scripts": {
+    "test": "vitest run --dir tests",
+    "build": "node scripts/build.mjs",
+    "guard": "node cli/index.mjs",
+    "mcp": "node mcp/server.mjs",
+    "check:browser": "node scripts/browser-qa.mjs",
+    "check:snapshot": "node scripts/check-snapshot.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2"
+  },
+  "devDependencies": {
+    "vitest": "4.1.12",
+    "playwright-core": "1.65.2",
+    "esbuild": "0.28.2"
+  }
+}

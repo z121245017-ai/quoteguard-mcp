@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Inspect Solana agent quotes and verify every market figure against a signed CoinGecko evidence capture.">
+<title>QuoteGuard · Solana inspection desk</title><style>/* BUNDLE_CSS */</style></head>
+<body><header><div class="bar"><div class="identity"><span class="mark" aria-hidden="true">Q</span><b>QuoteGuard</b><span class="mcp">MCP</span></div><span class="replay"><i></i> Signed replay</span></div></header>
+<main><div class="intro"><div><p class="kicker">Solana agent tools</p><h1>Pre-trade inspection</h1><p class="sub">Check a swap quote against observed prices, then follow the evidence.</p></div><div class="capture"><span>Market capture · UTC</span><strong id="capture">Verifying signature…</strong></div></div>
+<div id="error" role="alert" hidden></div><div class="workspace">
+<aside><h2>Quote scenarios</h2><p class="sidehelp">Caller inputs for replay</p><div id="scenarios"></div><div class="sidefoot"><i></i><span>Read-only · Solana mainnet data</span></div></aside>
+<section class="desk" aria-label="Inspector"><nav aria-label="Inspector views" id="tabs"></nav><div id="panel" aria-live="polite"></div></section></div>
+<footer><div><a href="https://www.coingecko.com/">Data provided by CoinGecko</a><span> / </span><a href="https://www.geckoterminal.com/">On-chain data provided by GeckoTerminal</a></div><span id="fingerprint"></span></footer></main>
+<dialog id="evidenceDialog" aria-labelledby="evidenceHeading"><div class="dialogtop"><div><p class="kicker">Source record</p><h2 id="evidenceHeading">Evidence inspector</h2></div><button id="closeDialog" aria-label="Close evidence">Close</button></div><div id="evidenceBody"></div></dialog>
+<script>/* BUNDLE_JS */</script></body></html>

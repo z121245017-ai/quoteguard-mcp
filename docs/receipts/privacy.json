@@ -1,0 +1,34 @@
+{
+  "checked_at_utc": "2026-12-02T06:44:33.194689+00:00",
+  "scope": "First-party sources, public HTTP corpus, release file inventory, and vendored text members up to 12 MB. Native binaries and media are integrity-hashed.",
+  "rules": [
+    "coingecko-token",
+    "provider-token",
+    "private-key-material",
+    "credential-in-url",
+    "nonempty-demo-key-assignment",
+    "private-home-path",
+    "private-file",
+    "unexpected-capture-endpoint"
+  ],
+  "counts": {
+    "release_files": 218,
+    "text_files": 4490,
+    "registry_archives": 145,
+    "registry_members_examined": 4438
+  },
+  "findings": [],
+  "reviewed_public_examples": [
+    {
+      "file": "playwright-core CLI help",
+      "rule": "credential-in-url",
+      "reason": "Literal user/password proxy example in the integrity-verified upstream help text"
+    },
+    {
+      "file": "playwright-core CLI help",
+      "rule": "credential-in-url",
+      "reason": "Literal user/password proxy example in the integrity-verified upstream help text"
+    }
+  ],
+  "data_boundary": "Public mint and pool identifiers, provider-returned metadata and upstream package authorship are part of the attributed sources. No wallet, private account export, environment file or signing secret is packaged."
+}

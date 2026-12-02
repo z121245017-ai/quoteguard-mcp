@@ -1,0 +1,337 @@
+{
+  "browser": "158.0.8127.37",
+  "checked_at_utc": "2026-12-02T06:39:20.791Z",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "layouts": [
+        {
+          "view": "wide",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "guard evidence",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "tight",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "thin",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "stale",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "buffer",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "verified memo",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "memo evidence",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "tampered memo",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "new pools",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "batch",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "MCP trace",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        }
+      ],
+      "batch_verdicts": [
+        "BLOCK",
+        "ALLOW",
+        "BLOCK",
+        "BLOCK",
+        "WARN"
+      ],
+      "authority_reasons_visible": true,
+      "page_or_console_errors": [],
+      "network_requests": [],
+      "exports": "all fields match"
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "layouts": [
+        {
+          "view": "wide",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "guard evidence",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "tight",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "thin",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "stale",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "buffer",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "verified memo",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "memo evidence",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "tampered memo",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "new pools",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "batch",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "MCP trace",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        }
+      ],
+      "batch_verdicts": [
+        "BLOCK",
+        "ALLOW",
+        "BLOCK",
+        "BLOCK",
+        "WARN"
+      ],
+      "authority_reasons_visible": true,
+      "page_or_console_errors": [],
+      "network_requests": [],
+      "exports": "all fields match"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "layouts": [
+        {
+          "view": "wide",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "guard evidence",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "tight",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "thin",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "stale",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "buffer",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "verified memo",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "memo evidence",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "tampered memo",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "new pools",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "batch",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "MCP trace",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        }
+      ],
+      "batch_verdicts": [
+        "BLOCK",
+        "ALLOW",
+        "BLOCK",
+        "BLOCK",
+        "WARN"
+      ],
+      "authority_reasons_visible": true,
+      "page_or_console_errors": [],
+      "network_requests": [],
+      "exports": "all fields match"
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "layouts": [
+        {
+          "view": "wide",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "guard evidence",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "tight",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "thin",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "stale",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "buffer",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "verified memo",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "memo evidence",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "tampered memo",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "new pools",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "batch",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        },
+        {
+          "view": "MCP trace",
+          "horizontal_overflow_px": 0,
+          "clipped": 0
+        }
+      ],
+      "batch_verdicts": [
+        "BLOCK",
+        "ALLOW",
+        "BLOCK",
+        "BLOCK",
+        "WARN"
+      ],
+      "authority_reasons_visible": true,
+      "page_or_console_errors": [],
+      "network_requests": [],
+      "exports": "all fields match"
+    }
+  ],
+  "screenshots": [
+    {
+      "name": "quote-block.png",
+      "width": 1440,
+      "height": 900,
+      "scope": "full page",
+      "clipped_controls_or_text": 0
+    },
+    {
+      "name": "diligence-memo.png",
+      "width": 1440,
+      "height": 1289,
+      "scope": "full page",
+      "clipped_controls_or_text": 0
+    },
+    {
+      "name": "citation-inspector.png",
+      "width": 630,
+      "height": 420,
+      "scope": "entire dialog",
+      "clipped_controls_or_text": 0
+    }
+  ]
+}

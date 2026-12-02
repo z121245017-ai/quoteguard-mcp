@@ -1,0 +1,102 @@
+{
+  "at_utc": "2026-12-02T06:44:17.061019+00:00",
+  "input_zip_sha256": "f378bd675e8a589850288defc71550bbdc3eedb9e90524a2ad44b1f4a1b499af",
+  "payload_sha256": "1ebc3711d7099d68e485b04681e628a573585b751445e2c874eb2aa4369f34fd",
+  "verified_file_checksums": 218,
+  "platform": "Darwin arm64",
+  "node": "v24.14.1",
+  "npm": "11.11.0",
+  "vitest": "4.1.12",
+  "offline_install": true,
+  "packed_consumer_offline_npm_ci": true,
+  "packed_consumer_sdk_and_cli": true,
+  "node_network_disabled_for_install_test_build": true,
+  "tinypool_in_lock": 0,
+  "suites": [
+    {
+      "suite": "citations.test.mjs",
+      "passed": 6
+    },
+    {
+      "suite": "discovery.test.mjs",
+      "passed": 2
+    },
+    {
+      "suite": "guard.test.mjs",
+      "passed": 33
+    },
+    {
+      "suite": "live.test.mjs",
+      "passed": 13
+    },
+    {
+      "suite": "stdio.test.mjs",
+      "passed": 7
+    }
+  ],
+  "passed": 61,
+  "failed": 0,
+  "skipped": 0,
+  "real_stdio_suite_passed": 7,
+  "rebuild_byte_identical": true,
+  "offline_html_sha256": "366ce3006adb05368193066dd39af3d96a9d532ea450bb1e6290ae81e1a1eaa0",
+  "snapshot_sha256": "2ddf4c53594f7ab23dca4ca9f7bba26b4d9c4551f0295bf9e6a044852e12dc1f",
+  "snapshot_response_count": 37,
+  "snapshot_asset_count": 7,
+  "replay_decisions": {
+    "wide": {
+      "decision": "BLOCK",
+      "reasons": [
+        "DEVIATION_EXCEEDED"
+      ],
+      "deviation_bps": "500"
+    },
+    "tight": {
+      "decision": "ALLOW",
+      "reasons": [
+        "WITHIN_POLICY"
+      ],
+      "deviation_bps": "18"
+    },
+    "thin": {
+      "decision": "BLOCK",
+      "reasons": [
+        "STALE_PRICE",
+        "LOW_LIQUIDITY"
+      ],
+      "deviation_bps": "19.0424"
+    },
+    "stale": {
+      "decision": "BLOCK",
+      "reasons": [
+        "STALE_QUOTE"
+      ],
+      "deviation_bps": "18"
+    },
+    "buffer": {
+      "decision": "WARN",
+      "reasons": [
+        "LIMITED_LIQUIDITY_BUFFER"
+      ],
+      "deviation_bps": "18"
+    }
+  },
+  "online_npm_audits": {
+    "full": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "production": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "checked_at_utc": "2026-12-02T06:40:57.367850+00:00",
+  "probe": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "nb_frames": "2016"
+      }
+    ],
+    "format": {
+      "duration": "84.000000"
+    }
+  },
+  "samples": [
+    {
+      "time_seconds": 10,
+      "ui_crop": [
+        0,
+        0,
+        1920,
+        960
+      ],
+      "ui_psnr_db": 54.67,
+      "caption_light_pixel_rows": [
+        1007,
+        1036
+      ]
+    },
+    {
+      "time_seconds": 56,
+      "ui_crop": [
+        0,
+        0,
+        1920,
+        960
+      ],
+      "ui_psnr_db": 56.02,
+      "caption_light_pixel_rows": [
+        1007,
+        1036
+      ]
+    },
+    {
+      "time_seconds": 68,
+      "ui_crop": [
+        0,
+        0,
+        1920,
+        960
+      ],
+      "ui_psnr_db": 53.44,
+      "caption_light_pixel_rows": [
+        1007,
+        1036
+      ]
+    }
+  ],
+  "ui_source": "actual 1920x960 Chromium recording",
+  "caption_band": [
+    0,
+    960,
+    1920,
+    120
+  ]
+}
